@@ -1,0 +1,8 @@
+export declare enum TransactionStatus {
+    INITIATED = "INITIATED",
+    PROCESSING = "PROCESSING",
+    AUTHORIZED = "AUTHORIZED",
+    CAPTURED = "CAPTURED",
+    FAILED = "FAILED",
+    RETRYING = "RETRYING"
+}
